@@ -6,7 +6,23 @@ Interfaz tipo hoja de cálculo, temas, generador de contraseñas, varias bóveda
 - Núcleo en **Rust** (crate `keepass`) y ventana con **Tauri 2**.
 - Interfaz en **React 19 + TypeScript** (Vite, zustand, i18next).
 - Idiomas: español e inglés (Configuración > General).
-- Versión actual: `0.1.0`.
+- Versión actual: `0.1.3`.
+
+## Descarga
+
+Baja la última versión desde la página de releases:
+
+**[Descargar ShhPass (última versión)](https://github.com/wil2793/ShhPass/releases/latest)**
+
+En "Assets" de esa página elige uno:
+
+| Archivo | Para qué |
+| --- | --- |
+| `ShhPass_<versión>_x64-setup.exe` | Instalador normal para Windows 10/11 de 64 bits. Es el recomendado. |
+| `ShhPass_<versión>_x64_es-ES.msi` | Instalador MSI en español (despliegues tipo Intune). |
+| `ShhPass_<versión>_x64_en-US.msi` | Instalador MSI en inglés. |
+
+Todas las versiones anteriores están en [Releases](https://github.com/wil2793/ShhPass/releases). Para instalar y actualizar, ver [Instalar](#instalar-usuario-final).
 
 ## Qué incluye
 
