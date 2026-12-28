@@ -1,0 +1,22 @@
+{
+  "Panel lateral contraído": "Collapsed side panel",
+  "Mostrar el panel lateral (F9)": "Show the side panel (F9)",
+  "Contraer el panel lateral (F9)": "Collapse the side panel (F9)",
+  "Bloqueada": "Locked",
+  "Contraer el grupo": "Collapse the group",
+  "Desplegar el grupo": "Expand the group",
+  "Nueva carpeta principal…": "New top-level folder…",
+  "Ruta de la carpeta": "Folder path",
+  "Dónde ver las carpetas": "Where to show folders",
+  "Panel lateral (a la izquierda)": "Side panel (on the left)",
+  "Pestañas (arriba)": "Tabs (on top)",
+  "Las carpetas principales son pestañas arriba. Si tienen subcarpetas forman un grupo con color que se despliega al elegirlo.": "Top-level folders are tabs on top. Folders with subfolders form a colored group that expands when you pick it.",
+  "Las carpetas están en un panel a la izquierda, que puedes contraer con F9.": "Folders are in a panel on the left, which you can collapse with F9.",
+  "Contraer o expandir la barra lateral": "Collapse or expand the side bar",
+  "Flechas ← →, ↓ ↑ (en las pestañas)": "Arrows ← →, ↓ ↑ (on the tabs)",
+  "Pestaña anterior o siguiente; ↓ entra a la primera subcarpeta y ↑ sube un nivel": "Previous or next tab; ↓ enters the first subfolder and ↑ goes up one level",
+  "Carpetas en panel lateral": "Folders in side panel",
+  "Carpetas en pestañas": "Folders in tabs",
+  "Expandir la barra lateral": "Expand the side bar",
+  "Contraer la barra lateral": "Collapse the side bar"
+}
