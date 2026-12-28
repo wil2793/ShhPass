@@ -10,15 +10,13 @@ Interfaz tipo hoja de cálculo, temas, generador de contraseñas, varias bóveda
 
 ## Descarga
 
-Baja la última versión desde la página de releases:
+**[Descargar ShhPass para Windows (instalador .exe)](https://github.com/wil2793/ShhPass/releases/latest/download/ShhPass-setup.exe)**
 
-**[Descargar ShhPass (última versión)](https://github.com/wil2793/ShhPass/releases/latest)**
-
-En "Assets" de esa página elige uno:
+El enlace baja directo la última versión, sin pasar por la página de releases. Si prefieres otro formato, elige uno en "Assets" de [la última versión](https://github.com/wil2793/ShhPass/releases/latest):
 
 | Archivo | Para qué |
 | --- | --- |
-| `ShhPass_<versión>_x64-setup.exe` | Instalador normal para Windows 10/11 de 64 bits. Es el recomendado. |
+| `ShhPass-setup.exe` | Instalador normal para Windows 10/11 de 64 bits. Es el recomendado y el que baja el enlace de arriba. Es el mismo archivo que `ShhPass_<versión>_x64-setup.exe`. |
 | `ShhPass_<versión>_x64_es-ES.msi` | Instalador MSI en español (despliegues tipo Intune). |
 | `ShhPass_<versión>_x64_en-US.msi` | Instalador MSI en inglés. |
 
