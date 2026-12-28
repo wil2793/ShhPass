@@ -1,0 +1,45 @@
+[package]
+name = "shhpass"
+version = "0.1.3"
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-clipboard-manager = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+keepass = { version = "0.18", features = ["save_kdbx4"] }
+rand = "0.8"
+zeroize = "1"
+csv = "1"
+base64 = "0.22"
+tokio = { version = "1", features = ["net", "time", "rt", "macros"] }
+tokio-util = { version = "0.7", features = ["compat"] }
+tiberius = { version = "0.13", features = ["sql-browser-tokio"] }
+tokio-postgres = "0.7"
+postgres-native-tls = "0.5"
+native-tls = "0.2"
+mysql_async = { version = "0.37", default-features = false, features = ["minimal-rust", "native-tls-tls"] }
+mongodb = "3"
+hdbconnect_async = "0.33"
+uuid = { version = "1", features = ["v4"] }
+chrono = "0.4"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+# Cifrado/KDF/compresiÃ³n optimizados tambiÃ©n en desarrollo: sin esto guardar tarda segundos en "tauri dev"
+[profile.dev.package."*"]
+opt-level = 3
+
+# tiberius con soporte para cambiar contraseÃ±as vencidas en el inicio de sesiÃ³n (ver vendor/tiberius, marcas [ShhPass])
+[patch.crates-io]
+tiberius = { path = "vendor/tiberius" }

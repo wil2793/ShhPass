@@ -1,0 +1,12 @@
+{
+  "identifier": "default",
+  "description": "Permisos de la ventana principal",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-is-minimized",
+    "core:window:allow-set-title",
+    "dialog:default",
+    "opener:default"
+  ]
+}
