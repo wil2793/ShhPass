@@ -20,7 +20,17 @@ El enlace baja directo la última versión, sin pasar por la página de releases
 | `ShhPass_<versión>_x64_es-ES.msi` | Instalador MSI en español (despliegues tipo Intune). |
 | `ShhPass_<versión>_x64_en-US.msi` | Instalador MSI en inglés. |
 
-Todas las versiones anteriores están en [Releases](https://github.com/wil2793/ShhPass/releases). Para instalar y actualizar, ver [Instalar](#instalar-usuario-final).
+Para instalar y actualizar, ver [Instalar](#instalar-usuario-final).
+
+### Versiones disponibles
+
+| Versión | Fecha | Descarga | Novedades |
+| --- | --- | --- | --- |
+| **0.1.3** (última) | 2026-12-28 | [Release v0.1.3](https://github.com/wil2793/ShhPass/releases/tag/v0.1.3) · [.exe](https://github.com/wil2793/ShhPass/releases/download/v0.1.3/ShhPass_0.1.3_x64-setup.exe) · [.msi es-ES](https://github.com/wil2793/ShhPass/releases/download/v0.1.3/ShhPass_0.1.3_x64_es-ES.msi) · [.msi en-US](https://github.com/wil2793/ShhPass/releases/download/v0.1.3/ShhPass_0.1.3_x64_en-US.msi) | Primera versión pública. Bloqueo por tiempo en minutos u horas (hasta 24 h), con aviso si se deja en 0. |
+
+Cada versión nueva se publica como un release en [Releases](https://github.com/wil2793/ShhPass/releases), con sus instaladores y los hashes SHA-256 en las notas. Esta tabla se actualiza al publicar una versión nueva.
+
+Las versiones 0.1.0 a 0.1.2 fueron compilaciones internas de desarrollo y no se publicaron.
 
 ## Qué incluye
 
